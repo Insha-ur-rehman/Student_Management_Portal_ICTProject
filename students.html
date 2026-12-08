@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Students - CampusRecords</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="students">
+<header class="site-header"><div class="inner">
+  <a class="brand" href="index.html">Campus<span>Records</span></a>
+  <nav class="site-nav">
+    <a href="index.html">Dashboard</a>
+    <a href="students.html" class="current">Students</a>
+    <a href="add-student.html">Add student</a>
+  </nav>
+  
+</div></header>
+<main>
+  <div class="page-title">
+    <div>
+      <h1>Students</h1>
+      <p>Search by name, registration ID or email.</p>
+    </div>
+    <a class="btn" href="add-student.html">Add student</a>
+  </div>
+
+  <div class="tools">
+    <input type="search" id="q" placeholder="Search students" aria-label="Search students">
+    <select id="fStatus" aria-label="Filter by status">
+      <option value="">All statuses</option>
+      <option>Active</option>
+      <option>Inactive</option>
+      <option>Graduated</option>
+    </select>
+    <select id="fProgram" aria-label="Filter by program">
+      <option value="">All programs</option>
+    </select>
+  </div>
+
+  <p class="count" id="info"></p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Reg. ID</th><th>Student</th><th>Program</th><th>Sem</th><th>Status</th><th>Actions</th></tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+
+  <dialog id="confirmBox">
+    <h3>Delete this student?</h3>
+    <p id="confirmText"></p>
+    <div class="form-actions">
+      <button class="btn plain" id="cancelDel" type="button">Keep student</button>
+      <button class="btn danger" id="okDel" type="button">Delete student</button>
+    </div>
+  </dialog>
+</main>
+<footer>Student Management Portal. Records are stored in this browser only.</footer>
+<script src="app.js"></script>
+</body>
+</html>
